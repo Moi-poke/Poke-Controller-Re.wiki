@@ -14,7 +14,7 @@ node --version
 uv run --frozen python tools/blockly_agent.py --help
 ```
 
-依頼文の先頭には、共通の作業手順を指定できます。
+依頼文の先頭には共通の作業手順を指定できます。
 
 ```text
 まず AGENTS.md と docs/AI_AUTOMATION.md を読み、Blockly 作業は docs/blockly-agent/README.md に従ってください。
@@ -29,17 +29,17 @@ uv run --frozen python tools/blockly_agent.py --help
 | 開いた画面と共同編集 | 「このエディタの指定位置へ待ちブロックを追加してください。ライブ編集を使い、保存は私が行います。」 |
 
 画像認識を含む場合は、開始画面、成功と失敗の見分け方、使用する実画像、打切り条件も伝えます。
-ゲーム仕様や画像の意味を、名前だけで推測させないでください。
+ゲーム仕様や画像の意味を名前だけで推測させないでください。
 
 ## 作成と保存の確認
 
-新規作成は、カタログ確認、仕様作成、`check`、`build --write` の順に進めます。
+新規作成はカタログ確認、仕様作成、`check`、`build --write` の順に進めます。
 保存済み作品は `.blockly.json` を読み、必要な欄や接続だけを部分編集します。
 古い仕様から作り直して、GUI で変更した配置やコメントを消す方法は使いません。
 
 生成した `.py` は派生物です。
-エージェントには、保存した二つのファイル、検査結果、GUI と実機で確認していない範囲を報告させます。
-正確な引数や JSON の構造は、[Blockly 共通手順](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/blockly-agent/README.md)と [CLI 契約](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/blockly-agent/references/cli.md)を使います。
+エージェントには保存した二つのファイル、検査結果、GUI と実機で確認していない範囲を報告させます。
+正確な引数や JSON の構造は [Blockly 共通手順](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/blockly-agent/README.md)と [CLI 契約](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/blockly-agent/references/cli.md)を使います。
 
 ## ライブ編集の対象を指定する
 
@@ -47,7 +47,7 @@ uv run --frozen python tools/blockly_agent.py --help
 起動ダイアログの「URLをコピー」で URL を取得し、CLI にはパスを除く origin を渡します。
 ポート番号は固定と決めつけず、別プロファイルを探索したり LAN へ公開したりしません。
 
-ライブ編集は、取得した版と現在の版が一致する場合だけ適用します。
+ライブ編集は取得した版と現在の版が一致する場合だけ適用されます。
 適用後は画面が未保存になるため、人が確認して保存します。
 ディスクへ保存したことと、開いた画面へ適用したことを混同しないでください。
 
@@ -56,7 +56,7 @@ uv run --frozen python tools/blockly_agent.py --help
 **作品の生成や検査への依頼は、Switch へ入力する許可ではありません。**
 試行の preview は本体へ接続せず、実機へ入力しません。
 実機へ送る場合は、生成コード、対象 URL、上限秒数を確認し、その版に明示的な許可を与えます。
-変更後や失敗後の再試行には、別の確認が必要です。
+変更後や失敗後の再試行には別の確認が必要です。
 
 時間制限はアプリの協調停止によるもので、GUI や OS が停止した場合の厳密な期限保証ではありません。
 本体の Esc や停止ボタンも使える状態で確認します。

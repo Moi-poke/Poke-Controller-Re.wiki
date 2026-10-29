@@ -7,9 +7,9 @@
 
 | 置き場 | 管理する内容 |
 |---|---|
-| README | アプリの概要、導入の入口、版ごとの変更点 |
+| README | アプリの概要、導入の案内、バージョンごとの変更点 |
 | Wiki | 目的別の操作手順、確認する結果、問題解決への案内 |
-| `docs/` とコード | API、CLI、ファイル形式、プロトコル、設計根拠、検査の契約 |
+| `docs/` とコード | API、CLI、ファイル形式、プロトコル、設計根拠、検査の仕様 |
 | `docs/archive/` | 完了した計画とレビューの記録 |
 
 手順を実装の順番で並べず、利用者が行う作業の順番で書きます。
@@ -32,12 +32,12 @@
 
 ## ページとリンク
 
-ページ名には、Windows のファイル名に使えない `\ / : * ? " < > |` を含めません。
+ページ名には Windows のファイル名に使えない `\ / : * ? " < > |` を含めません。
 Markdown のファイル名が Wiki のページ名になります。
 `Home.md` を入口、`_Sidebar.md` を共通目次、`_Footer.md` を共通の参照案内に使います。
 
 Wiki 内はページ名への相対リンクを使います。
-リポジトリ内の資料には、`https://github.com/Moi-poke/Poke-Controller-Re/blob/main/...` または `tree/main/...` の URL を使います。
+リポジトリ内の資料には `https://github.com/Moi-poke/Poke-Controller-Re/blob/main/...` または `tree/main/...` の URL を使います。
 画像はリポジトリの公開画像を絶対 URL で参照し、ローカルのパスや個人の設定を公開しません。
 
 ページを追加・改名したら、Home、サイドバー、既存ページからのリンクを一緒に更新します。
@@ -57,7 +57,7 @@ cd Poke-Controller-Re.wiki
 初回整理時の公開ブランチは `master` です。
 別のブランチへ push しただけでは公開されないため、実際の既定ブランチを確認してください。
 
-公開前には、次を確認します。
+公開前には次を確認します。
 
 1. 手順を、対象バージョンのコード、CLI ヘルプ、画面ラベルと照合します。
 2. Wiki 内リンク、リポジトリの参照先、画像を確認します。
@@ -72,7 +72,7 @@ Wiki だけを更新しても、アプリ本体やリポジトリ側の文書は
 
 ## 構成と記述の参考資料
 
-初回整理では、次の原典と実例を確認しました。
+初回整理では次の原典と実例を確認しました。
 他プロジェクトの本文を転載せず、構成と記述の判断に使っています。
 
 - [GitHub 公式「About wikis」](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)：README と Wiki の用途。
@@ -84,6 +84,7 @@ Wiki だけを更新しても、アプリ本体やリポジトリ側の文書は
 - [同系統の Extension 版 Wiki](https://github.com/futo030/Poke-Controller-Modified-Extension/wiki)：利用者、コマンド作成者、開発者を分けた案内例。
 - [japanese-tech-writing](https://github.com/hikimay/japanese-tech-writing)と [k16shikano の原典](https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d)：段落、論証、必要な留保、不要な演出の点検。
 - [japanese-technical-writing](https://github.com/libratechw/japanese-technical-writing)：手順書など実用文の目的、読者、確認結果に応じた構成。
+- [yomiyasu](https://github.com/nanaism/yomiyasu)：意味や条件を保ちながら、主述関係、修飾、文のつながり、不要な装飾を見直すための推敲スキル。
 
 スキルの利用件数や独自の採点だけで、文章の正確さや読みやすさを保証しません。
-事実の確認は、リポジトリや実際の表示・動作との照合で行います。
+事実はリポジトリや実際の表示・動作と照合して確認します。

@@ -1,7 +1,7 @@
 # Poke-Controller Re: の使い方
 
-Poke-Controller Re: は、PC から Nintendo Switch へ操作を送り、映像や音声を使って操作を自動化するデスクトップアプリです。
-この Wiki には、導入、操作、自作コマンドの作成、困ったときの確認手順をまとめています。
+Poke-Controller Re: は PC から Nintendo Switch へ操作を送り、映像や音声を使って操作を自動化するデスクトップアプリです。
+この Wiki には導入、操作、自作コマンドの作成、困ったときの確認手順をまとめています。
 
 ![Poke-Controller Re: のメイン画面](https://raw.githubusercontent.com/Moi-poke/Poke-Controller-Re/main/docs/images/main-window.png)
 
@@ -39,7 +39,7 @@ Poke-Controller Re: は、PC から Nintendo Switch へ操作を送り、映像�
 
 この Wiki は [Poke-Controller Re: の main](https://github.com/Moi-poke/Poke-Controller-Re) を対象にしています。
 初回整理では [da68d43](https://github.com/Moi-poke/Poke-Controller-Re/commit/da68d4309df9253149052466035f4bb19833b1f4) の文書と通信方式の登録を照合しました。
-各ページの「詳細資料」は更新される `main` を参照するため、過去版を使う場合は手元のリポジトリに含まれる文書も確認してください。
+各ページの「詳細資料」は更新される `main` を参照するため、過去のバージョンを使う場合は手元のリポジトリに含まれる文書も確認してください。
 
 旧 Modified 版から開発履歴を引き継いだ経緯は、[README の「プロジェクトの系譜」](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/README.md#プロジェクトの系譜)にあります。
 本家や別派生版の Wiki は参考資料であり、Re: の導入方法や画面と同じとは限りません。
