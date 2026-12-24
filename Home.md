@@ -19,7 +19,7 @@ Poke-Controller Re: は、PC から Nintendo Switch へ操作を送り、映像�
 | 画面の画像や色で判断する | [画像認識](画像認識) |
 | ゲーム音を聞く、音を検知する | [音声](音声) |
 | PC のコントローラやジャイロ（3D プレビューを含む）を使う | [コントローラ入力](コントローラ入力) |
-| Python でコマンドを書く | [Python コマンド](Pythonコマンド) |
+| Python でコマンドを書く・ext 版向けスクリプトを動かす | [Python コマンド](Pythonコマンド) |
 | 自作コマンドを zip で配る、取り込む | [スクリプト配布](スクリプト配布) |
 | Codex や Claude Code に Blockly の作成を依頼する | [外部 AI](外部AI) |
 
@@ -35,6 +35,6 @@ Poke-Controller Re: は、PC から Nintendo Switch へ操作を送り、映像�
 
 ## 対象バージョン
 
-この Wiki は [Poke-Controller Re: の main](https://github.com/Moi-poke/Poke-Controller-Re) を対象にしています。各ページの「詳細資料」は更新される `main` ブランチを参照するため、過去のバージョンを使う場合は、手元のリポジトリに含まれる文書もあわせてご確認ください。
+この Wiki は [Poke-Controller Re: の main](https://github.com/Moi-poke/Poke-Controller-Re)（現行 `v0.1.0` 以降）を対象にしています。各ページの「詳細資料」は更新される `main` ブランチを参照するため、過去のバージョンを使う場合は、手元のリポジトリに含まれる文書もあわせてご確認ください。
 
 なお、本家 Poke-Controller や別派生版の Wiki は参考資料であり、Re: の導入方法や画面構成と同じとは限りません。
