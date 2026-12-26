@@ -1,6 +1,6 @@
 # 外部 AI に Blockly の作成を依頼する
 
-利用者が取得したリポジトリの clone を Codex や Claude Code などの外部エージェントのワークスペースとして開き、既存の Blockly CLI（`tools/blockly_agent.py`）を使って作品を作成・編集します。Poke-Controller Re: 本体への LLM 組込み、MCP、利用者ごとの専用スキルの別途インストールは不要です。生成した作品は、通常の Blockly エディタで開いて編集できます。
+利用者が取得したリポジトリの clone を Codex や Claude Code などの外部エージェントのワークスペースとして開き、既存の Blockly CLI（`tools/blockly_agent.py`）を使って作品を作成・編集します。Blockly CLI のみを使う場合、Poke-Controller Re: 本体への LLM 組込み、MCP、専用スキルの別途インストールは不要です。より深い自動化・画面確認には、オプトインの Local Control API / CLI / stdio MCP も利用できます（末尾「Local Control API / MCP 連携」参照）。生成した作品は、通常の Blockly エディタで開いて編集できます。
 
 ## 準備する
 
@@ -63,9 +63,19 @@ uv run --frozen python tools/blockly_agent.py --help
 
 設定ファイル（`settings*.ini`）、ロックファイル（`pokecon*.lock`）、Discord の Webhook 設定、私有の撮影画像を一括で共有する必要はありません。同梱の `SerialController/Template/` と利用者が追加した私有画像を区別し、必要な画像だけを選んで確認のうえ共有します。なお、アプリ起動中に設定ファイルを手編集すると終了時に上書きされるため避けてください。
 
+## Local Control API / MCP 連携（v0.2.0 以降）
+
+Blockly の編集・保存だけでなく、実行中の本体から画面取得・OCR・シーン判定・ジョブ制御を行いたい場合は、オプトインの Local Control API（3 段階権限）と `tools/pokecon_ctl.py` / `tools/pokecon_mcp.py` を利用できます。
+
+- **既定 OFF**: ランチャー（`SerialController/launcher.py`）または `Window.py` の `--control-api`（読取）/ `--control-api-write`（書込・実行）/ `--control-api-direct-input`（直接入力）で明示的に有効化します。
+- **セットアップ手順**: [AI_MCP_SETUP.md](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/AI_MCP_SETUP.md)
+- **運用プレイブック**: [AI_AGENT_PLAYBOOK.md](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/AI_AGENT_PLAYBOOK.md)
+
 ## 詳細資料
 
 - [外部 AI の利用手順](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/AI_AUTOMATION.md)
+- [Local Control API / MCP セットアップ](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/AI_MCP_SETUP.md)
+- [AI エージェント運用プレイブック](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/AI_AGENT_PLAYBOOK.md)
 - [Blockly 共通手順](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/blockly-agent/README.md)
 - [CLI 契約](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/blockly-agent/references/cli.md)
 - [実画像を使う認識準備](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/docs/blockly-agent/references/vision.md)
