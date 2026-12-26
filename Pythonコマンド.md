@@ -40,7 +40,7 @@ class MyThreeA(PythonCommand):
 
 ## 画像や音声を使う
 
-- **映像を使う**: `ImageProcPythonCommand` と同梱の `BlocklySampleVision.py` を参照してください。
+- **映像を使う**: `ImageProcPythonCommand` と同梱の `color_detect_sample.py` を参照してください。
 - **音声を使う**: `AudioPythonCommand` と `listen_shiny2.py` を参照してください。
 - **環境ごとの調整**: 入力の時間や検知条件は対象環境で確認します。作例の数値は一例であり、ゲーム全般の成功条件としては扱いません。
 
@@ -77,7 +77,7 @@ uv run --frozen python tools/probes/ext_compat_audit.py scan "<スクリプト�
 
 - [README.md（スクリプト作成と ext 互換 API 一覧）](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/README.md)
 - [入力だけの既存作例](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/SerialController/Commands/PythonCommands/MashA.py)
-- [画像認識の作例](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/SerialController/Commands/PythonCommands/BlocklySampleVision.py)
+- [画像認識の作例](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/SerialController/Commands/PythonCommands/color_detect_sample.py)
 - [音声検知の作例](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/SerialController/Commands/PythonCommands/listen_shiny2.py)
 - [ログ出力の作例](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/SerialController/Commands/PythonCommands/LoggingSample.py)
 - [公開 API の定義](https://github.com/Moi-poke/Poke-Controller-Re/blob/main/SerialController/pokecon/domain/user_api_allowlist.py)
